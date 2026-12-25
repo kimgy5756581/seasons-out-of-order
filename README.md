@@ -13,7 +13,7 @@ It is made for players who enjoy short top-down action games, and for
 classmates and instructors reviewing how the team built a complete game
 through issues, branches, reviews, and tests.
 
-**▶ Play in your browser (no install): https://kimgy5756581.github.io/go/**
+**▶ Play in your browser (no install): https://kimgy5756581.github.io/seasons-out-of-order/**
 
 ## Trailer
 
@@ -26,7 +26,7 @@ Sua walks the spring forest to *Where the Wild Blooms Grow*, the spring room tra
 Pick whichever is easiest — you only need one of the three:
 
 1. **Browser link (no install):** open
-   https://kimgy5756581.github.io/go/ and click **Start**. The opening
+   https://kimgy5756581.github.io/seasons-out-of-order/ and click **Start**. The opening
    trailer plays first; the **Skip opening** button jumps straight in.
 2. **Windows double-click:** install Node.js 20 or later from
    https://nodejs.org, download this repo as a ZIP (green **Code** button →
